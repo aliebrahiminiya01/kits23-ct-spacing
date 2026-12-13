@@ -1,0 +1,9 @@
+.venv/
+.ipynb_checkpoints/
+.totalseg/
+data/
+results/masks/
+.DS_Store
+.idea/
+__pycache__/
+results/.in-progress.csv

@@ -1,0 +1,11 @@
+TotalSegmentator==2.18.0
+torch==2.11.0
+torchvision==0.26.0
+nnunetv2==2.8.1
+numpy==2.4.6
+scipy==1.17.1
+nibabel==5.4.2
+SimpleITK==2.5.6
+pandas==2.3.3
+matplotlib==3.11.2
+ipykernel==7.4.0
